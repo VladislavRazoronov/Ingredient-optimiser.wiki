@@ -7,7 +7,7 @@
 * __str __() - повертає стрічку з описом їжі(вона повинна мати певні аргументи)
 ----
 ===Діаграма класу для структури даних===
-
+[[Діаграма|https://github.com/VladislavRazoronov/Ingredient-optimiser/blob/master/Data%20Structure%20Diagram.png]]
 ----
 ===Діаграма класу для абстрактного типу даних ===
-
+[[Діаграма|https://github.com/VladislavRazoronov/Ingredient-optimiser/blob/master/Abstract%20Food%20type%20diagram.png]]
